@@ -1,6 +1,8 @@
 # Greenfields Lodge website
 
-One page per menu heading: `index.html` (home), `about.html`, `team.html`, `sales.html`, `gallery.html`, `graduates.html`, `news.html`, `contact.html`. Photos, the logo and the shared stylesheet (`site.css`) are in `assets/`.
+One page per menu heading: `index.html` (home, which is the hero plus About Us), `team.html`, `sales.html`, `gallery.html`, `graduates.html`, `news.html`, `contact.html`. The shared stylesheet is `assets/site.css`.
+
+Photos: `assets/` (page photos and logo), `assets/lots/` (2026 sale lot photos), `assets/gallery/` (full size) and `assets/gallery/thumbs/` (small copies the gallery page shows).
 
 ## Editing
 
@@ -9,6 +11,12 @@ One page per menu heading: `index.html` (home), `about.html`, `team.html`, `sale
 - The yearling cards are under the "Our draft" label in `sales.html`. Each card has a "Photo coming soon" tile, a lot line, the sire x dam heading and the selling points.
 - To add a photo, put the file in `assets/` and point an `<img src="assets/your-file.jpg">` at it.
 - There is no Services page yet. The Services menu link is in every page but carries the word `hidden`. Add `services.html` and remove `hidden` from the link to show it.
+
+## Where the facts came from
+
+- Sale results (lot, sire, dam, price, buyer) are from the Magic Millions Perth catalogue pages held in the `greenfields` repository (`sales_raw/`).
+- Graduate records (starts, wins, black type) and the yearling selling points are from that repository's data files as at 9 December 2026. They go out of date and need refreshing.
+- A new gallery photo needs two files with the same name: a full-size copy in `assets/gallery/` and a 640px copy in `assets/gallery/thumbs/`.
 
 ## Rules for the wording
 

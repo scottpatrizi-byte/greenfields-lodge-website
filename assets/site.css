@@ -4,3 +4,11 @@ a{color:#141414}a:hover{color:#4E7A16}
 img{max-width:100%}
 [hidden]{display:none!important}
 .home-links a:hover{color:#141414;border-color:#8CC63F}
+.gallery-grid{columns:4 240px;column-gap:14px}
+.gallery-grid a{display:block;margin:0 0 14px;break-inside:avoid}
+.gallery-grid img{display:block;width:100%;height:auto}
+.grad-wrap{overflow-x:auto}
+table.grad{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45;min-width:640px}
+table.grad th{text-align:left;font-family:Archivo,sans-serif;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#5E5E5E;padding:10px 14px 10px 0;border-bottom:1px solid #141414}
+table.grad td{padding:11px 14px 11px 0;border-bottom:1px solid #DDDDDD;color:#5E5E5E;vertical-align:top}
+table.grad td.nm{font-family:Newsreader,serif;font-size:19px;color:#141414;white-space:nowrap}
