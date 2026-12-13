@@ -1,6 +1,6 @@
 # Greenfields Lodge website
 
-One page per menu heading: `index.html` (home, which is the hero plus About Us), `team.html`, `sales.html`, `gallery.html`, `graduates.html`, `news.html`, `contact.html`. The shared stylesheet is `assets/site.css`.
+One page per menu heading: `index.html` (home, which is the hero, About Us and Our Team), `sales.html`, `gallery.html`, `graduates.html`, `news.html`, `contact.html`. The shared stylesheet is `assets/site.css`.
 
 Photos: `assets/` (page photos and logo), `assets/lots/` (2026 sale lot photos), `assets/gallery/` (full size) and `assets/gallery/thumbs/` (small copies the gallery page shows).
 
